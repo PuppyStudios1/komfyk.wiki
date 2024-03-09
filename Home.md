@@ -14,4 +14,4 @@ to customize your kernel (work in progress) run this:
 `make menuconfig`
 menuconfig uses kconfig to have kernel customization features.
 but if you want to make your kernel into an image(iso) use this command:
-`make -K`1. 
+`make -K` 
