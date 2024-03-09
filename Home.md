@@ -6,6 +6,7 @@
 
 to use the komfyk tool, type this command in your terminal/console:
 `git clone --depth 1 https://github.com/PuppyStudios1/komfyk.git`
+or if you want the zipball, go [here](https://github.com/PuppyStudios1/komfyk/archive/refs/heads/main.zip)
 
 you then will see a folder named 'komfyk' inside it has all the basic and nessesary components for the kernel.
 to customize your kernel (work in progress) run this:
